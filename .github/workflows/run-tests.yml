@@ -4,15 +4,15 @@
 name: integration test
 
 env:
-  AUTH_ACCOUNT_NAME: ${{ secrets.AUTH_ACCOUNT_NAME }}
+  AUTH_ACCOUNT_NAME: ${{ vars.AUTH_ACCOUNT_NAME }}
   AUTH_GRANT_TYPE: ${{ secrets.AUTH_GRANT_TYPE }}
   AUTH_PASSWORD: ${{ secrets.AUTH_PASSWORD }}
   AUTH_USERNAME: ${{ secrets.AUTH_USERNAME }}
   CLIENT_IDENTIFIER: ${{ secrets.CLIENT_IDENTIFIER }}
   CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
   CLIENT_VERSION: ${{ secrets.CLIENT_VERSION }}
-  OAUTH_ENDPOINT: ${{ secrets.OAUTH_ENDPOINT }}
-  BASE_URL: ${{ secrets.BASE_URL }}
+  OAUTH_ENDPOINT: ${{ vars.OAUTH_ENDPOINT }}
+  BASE_URL: ${{ vars.BASE_URL }}
   NPM_TOKEN: 'N/A'
 
 on:
